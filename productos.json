@@ -1,0 +1,8 @@
+[
+  { "id": 1, "nombre": "Papa", "precio": 400 },
+  { "id": 2, "nombre": "Cebolla", "precio": 600 },
+  { "id": 3, "nombre": "Zanahoria", "precio": 500 },
+  { "id": 4, "nombre": "Naranja", "precio": 900 },
+  { "id": 5, "nombre": "Banana", "precio": 3000 },
+  { "id": 6, "nombre": "Manzana", "precio": 3500 }
+]

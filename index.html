@@ -3,11 +3,45 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
     <script src="main.js" defer></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
     <title>Tropezon Quinta Fresca</title>
   </head>
   <body>
-    <h1>Quinta Fresca Shop</h1>
-    <h1>De la quinta a tu mesa , en un click</h1>
+    <header>
+      <img src="img/logo.png" alt="Logo Tqf" id="logo" />
+      <nav id="menu">
+        <ul>
+          <li><a href="#productos-container">Productos</a></li>
+          <li>
+            <a href="#carrito-section">
+              Carrito (<span id="contador-carrito">0</span>)
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <h1>Tropezon Quinta Fresca</h1>
+    <section id="productos-container"></section>
+
+    <section id="carrito-section">
+      <h2>🛒 Carrito</h2>
+      <div id="acciones-carrito">
+        <button id="btnVerCarrito">Ver carrito</button>
+        <button id="btnBorrarCarrito">Borrar carrito</button>
+      </div>
+      <div id="carrito-content" class="carrito-card" style="display: none">
+        <ul id="carrito-container"></ul>
+        <p id="total"></p>
+        <button id="btnComprar">Finalizar Compra</button>
+      </div>
+    </section>
   </body>
 </html>
